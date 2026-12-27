@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#20120d">
+  <meta name="robots" content="noindex, noarchive">
+  <title>我爱梧桐</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { margin: 0; }
+    body { background: #20120d; }
+    main {
+      position: relative; isolation: isolate; overflow: hidden;
+      height: 100vh; height: 100dvh;
+      display: grid; place-items: center;
+    }
+    main::before {
+      content: ""; position: absolute; z-index: -1; inset: -60px;
+      background: url("./bear.jpg") center / cover;
+      filter: blur(36px) brightness(.56);
+    }
+    img {
+      display: block; width: min(100vw, 74.97vh); width: min(100vw, 74.97dvh);
+      height: auto; box-shadow: 0 0 70px #17080366;
+    }
+  </style>
+</head>
+<body>
+  <main><img src="./bear.jpg" width="1279" height="1706" alt="戴着毛线帽的小熊" fetchpriority="high"></main>
+</body>
+</html>
